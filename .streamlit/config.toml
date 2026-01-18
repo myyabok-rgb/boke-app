@@ -1,0 +1,7 @@
+[theme]
+primaryColor="#d63031"
+backgroundColor="#FFFFFF"
+secondaryBackgroundColor="#f8f9fa"
+textColor="#333333"
+[server]
+enableCORS=false
